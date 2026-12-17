@@ -298,7 +298,7 @@ code{background:#f6f8fa;padding:.1rem .3rem;border-radius:.25rem}
       "Cache-Control": "no-store",
       "X-Frame-Options": "DENY",
       "Content-Security-Policy":
-        "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'",
+        "default-src 'none'; style-src 'unsafe-inline'; form-action 'self' https:; frame-ancestors 'none'",
       "Referrer-Policy": "no-referrer",
       ...headers,
     },
