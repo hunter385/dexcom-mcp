@@ -33,7 +33,6 @@ RUN deno task check && mkdir -p /data && chown deno:deno /data
 USER deno
 
 ENV DEXCOM_MCP_KV_PATH=/data/dexcom-mcp.kv
-VOLUME ["/data"]
 EXPOSE 3000
 
 ENTRYPOINT ["deno", "run", "--unstable-kv", "--allow-env", "--allow-net", "--allow-read", "--allow-write=/data", "--cached-only", "packages/dexcom-mcp/src/index.ts", "--http", "--host", "0.0.0.0"]
